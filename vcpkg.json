@@ -1,0 +1,7 @@
+{
+    "name": "roller-coaster-tycoon",
+    "version-string": "0.1.0",
+    "dependencies": [
+        "glfw3"
+    ]
+}
