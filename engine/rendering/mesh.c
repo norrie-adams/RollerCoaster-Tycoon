@@ -19,19 +19,19 @@ Mesh mesh_create(float* vertices, unsigned int floatCount, unsigned int* indices
     glBindBuffer(GL_ELEMENT_ARRAY_BUFFER, mesh.EBO);
     glBufferData(GL_ELEMENT_ARRAY_BUFFER, indexCount * sizeof(unsigned int), indices, GL_STATIC_DRAW);
 
-    GLsizei stride = 8 * sizeof(float);
+    GLsizei stride = 3 * sizeof(float);
 
     // Position attribute (location 0)
     glVertexAttribPointer(0, 3, GL_FLOAT, GL_FALSE, stride, (void *)0);
     glEnableVertexAttribArray(0);
 
-    // Texture coordinate attribute (location 1)
+    /* Texture coordinates are not part of this vertex layout yet.
     glVertexAttribPointer(1, 2, GL_FLOAT, GL_FALSE, stride, (void *)(3 * sizeof(float)));
     glEnableVertexAttribArray(1);
 
-    // Normal coordinate attribute (location 2)
+    // Normal coordinates are not part of this vertex layout yet.
     glVertexAttribPointer(2, 3, GL_FLOAT, GL_FALSE, stride, (void *)(5 * sizeof(float)));
-    glEnableVertexAttribArray(2); 
+    glEnableVertexAttribArray(2); */
 
     // Unbind VAO first
     glBindVertexArray(0);

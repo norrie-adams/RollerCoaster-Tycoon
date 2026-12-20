@@ -31,6 +31,8 @@ set(GAME_FILES
     engine/rendering/mesh.h
     engine/rendering/shader.c
     engine/rendering/shader.h
+    engine/rendering/renderer.c
+    engine/rendering/renderer.h
 )
 
 # Executable
