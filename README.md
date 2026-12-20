@@ -6,7 +6,7 @@ This is my own version of RollerCoaster Tycoon, coded in C with OpenGL.
 
 **Dependencies:**
 * CMake
-* C++20 Compiler
+* C17+ Compiler
 * vcpkg
 * Ninja Build Generator
 
