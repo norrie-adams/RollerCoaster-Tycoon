@@ -20,6 +20,6 @@ To build and then execute (if on windows):
 
 ```bash
 cmake --build build
-./build/RollerCoaster-Tycoon
+./build/RollerCoasterTycoon.exe
 ````
 
