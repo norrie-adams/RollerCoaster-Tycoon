@@ -25,10 +25,12 @@ target_include_directories(glad PUBLIC
 # Game source files
 set(GAME_FILES
     game/main.c
-    game/window.c
-    game/window.h
-    game/rendering/mesh.c
-    game/rendering/mesh.h
+    engine/window.c
+    engine/window.h
+    engine/rendering/mesh.c
+    engine/rendering/mesh.h
+    engine/rendering/shader.c
+    engine/rendering/shader.h
 )
 
 # Executable
@@ -38,6 +40,7 @@ add_executable(RollerCoasterTycoon
 
 # Include directories
 target_include_directories(RollerCoasterTycoon PRIVATE
+    ${CMAKE_CURRENT_SOURCE_DIR}
     ${CMAKE_CURRENT_SOURCE_DIR}/game
     ${CMAKE_CURRENT_SOURCE_DIR}/include
 )

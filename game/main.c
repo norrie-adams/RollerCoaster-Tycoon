@@ -1,14 +1,14 @@
 #include <stdio.h>
-#include "window.h"
+#include "engine/window.h"
 
 int main() {
-    printf("Initalizating Game...");
+    printf("Initalizating Game...\n");
     if(!window_init(1280, 700, "RollerCoaster Tycoon")) {
         return -1;
     }
 
     // Main Game Loop
-    while (1) {
+    while (!window_should_close()) {
         window_update();
     }
 

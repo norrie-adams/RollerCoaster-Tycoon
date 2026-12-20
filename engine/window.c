@@ -5,7 +5,7 @@
 
 static GLFWwindow* game_window = NULL;
 
-bool window_init(int width, int height, char* title) {
+bool window_init(int width, int height, const char* title) {
     if (!glfwInit()) {
         printf("GLFW Init Failed");
         return false;
@@ -23,7 +23,16 @@ bool window_init(int width, int height, char* title) {
     }
 
     glfwMakeContextCurrent(game_window);
+    if (!gladLoadGLLoader((GLADloadproc)glfwGetProcAddress)) {
+        printf("Failed to initialize GLAD\n");
+        return false;
+    }
+
     return true;
+}
+
+bool window_should_close(void) {
+    return glfwWindowShouldClose(game_window);
 }
 
 void window_update() {

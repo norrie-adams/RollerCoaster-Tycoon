@@ -1,5 +1,4 @@
 #include "mesh.h"
-#include <glad/glad.h>
 
 Mesh mesh_create(float* vertices, unsigned int floatCount, unsigned int* indices, unsigned int indexCount) {
     Mesh mesh = {0};
