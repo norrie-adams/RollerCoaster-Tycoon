@@ -7,6 +7,7 @@ int main() {
         return -1;
     }
 
+    // Main Game Loop
     while (1) {
         window_update();
     }

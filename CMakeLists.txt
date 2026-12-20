@@ -1,4 +1,3 @@
-
 cmake_minimum_required(VERSION 3.15)
 
 project(RollerCoasterTycoon
@@ -28,6 +27,8 @@ set(GAME_FILES
     game/main.c
     game/window.c
     game/window.h
+    game/rendering/mesh.c
+    game/rendering/mesh.h
 )
 
 # Executable
